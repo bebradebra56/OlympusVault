@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "589480320840",
+    "project_id": "olympusvault-56d6e",
+    "storage_bucket": "olympusvault-56d6e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:589480320840:android:53b5498a9c026c9c53dd7d",
+        "android_client_info": {
+          "package_name": "com.olumsvalit.softcl"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDm-J7gQDrR3-gN3Gxn2uIR7F5pt3d65zU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/olympus_vault_graph"
+    app:startDestination="@id/olympusVaultLoadFragment">
+
+    <fragment
+        android:id="@+id/olympusVaultLoadFragment"
+        android:name="com.olumsvalit.softcl.rtgjoro.presentation.ui.load.OlympusVaultLoadFragment"
+        android:label="OlympusVaultLoadFragment" >
+        <action
+            android:id="@+id/action_olympusVaultLoadFragment_to_olympusVaultV"
+            app:destination="@id/olympusVaultV"
+            app:popUpTo="@id/olympus_vault_graph"
+            app:popUpToInclusive="true" />
+    </fragment>
+    <fragment
+        android:id="@+id/olympusVaultV"
+        android:name="com.olumsvalit.softcl.rtgjoro.presentation.ui.view.OlympusVaultV"
+        android:label="OlympusVaultV" />
+</navigation>
