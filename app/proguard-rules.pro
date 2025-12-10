@@ -20,10 +20,25 @@
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
 
--keep,allowobfuscation class ** { *; }
+############ APPSFLYER ############
 -keep class com.appsflyer.** { *; }
+-keep class com.appsflyer.internal.** { *; }
+-dontwarn com.appsflyer.**
+
+############ FIREBASE ############
+-keep class com.google.firebase.installations.** { *; }
+-keep class com.google.firebase.analytics.** { *; }
+-keep class com.google.firebase.** { *; }
+-keep class com.google.firebase.messaging.** { *; }
+-keepclassmembers class com.google.firebase.iid.** { *; }
+
+-dontwarn com.google.firebase.analytics.**
+-dontwarn com.google.firebase.messaging.**
+-dontwarn com.google.firebase.iid.**
+-dontwarn com.google.firebase.installations.**
+
+############ KOTLIN ############
 -keep class kotlin.jvm.internal.** { *; }
--keep public class com.android.installreferrer.** { *; }
 
 
 -dontwarn com.google.api.client.http.GenericUrl
